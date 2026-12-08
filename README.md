@@ -4,7 +4,7 @@
 
 **An adaptive learning platform exploring accessible, personalized learning experiences for students with diverse needs.**
 
-<img src="https://img.shields.io/badge/ARADHANA%20%7C%20PROJECT-98334A?style=for-the-badge" alt="Aradhana project" />
+<img src="https://img.shields.io/badge/LEARNING%20DNA-DB2777?style=for-the-badge" alt="learning-dna theme" />
 
 [Repository](https://github.com/aradhana-bit/learning-dna) · [GitHub Profile](https://github.com/aradhana-bit)
 
