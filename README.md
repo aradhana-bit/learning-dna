@@ -27,6 +27,8 @@
 |  **Source code** | https://github.com/aradhana-bit/learning-dna |
 
 >  **Note:** the backend runs on a free Render plan and sleeps after ~15 minutes of inactivity. The **first load can take 30–60 seconds** while it wakes up. The app shows a loading message that explains this, and everything is fast afterwards.
+>
+> The hosted backend currently uses in-memory storage, so account and learning-progress data may reset when the service restarts. Configure a persistent MongoDB connection before using it for real student records.
 
 ---
 
