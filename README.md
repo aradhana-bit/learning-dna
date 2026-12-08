@@ -1,5 +1,11 @@
 <div align="center">
 
+<img src="README-BANNER.svg" alt="learning-dna — Building ideas into reality" width="100%" />
+
+</div>
+
+<div align="center">
+
 # Learning DNA
 
 **An adaptive learning platform exploring accessible, personalized learning experiences for students with diverse needs.**
