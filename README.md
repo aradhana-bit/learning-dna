@@ -12,7 +12,7 @@
 
 <img src="https://img.shields.io/badge/LEARNING%20DNA-DB2777?style=for-the-badge" alt="learning-dna theme" />
 
-[Repository](https://github.com/aradhana-bit/learning-dna) · [GitHub Profile](https://github.com/aradhana-bit)
+**[Live App](https://learning-dna-one.vercel.app)** · [API](https://learning-dna-api-xa4z.onrender.com/api/status) · [Repository](https://github.com/aradhana-bit/learning-dna) · [GitHub Profile](https://github.com/aradhana-bit)
 
 </div>
 
@@ -22,9 +22,9 @@
 
 | Part | Link |
 |---|---|
-|  **Web app (frontend)** | **https://learning-dna.vercel.app** |
-|  **API health check (backend)** | https://learning-dna-api.onrender.com/api/status |
-|  **Source code** | https://github.com/Svn8efx/learning-dna |
+|  **Web app (frontend)** | **https://learning-dna-one.vercel.app** |
+|  **API health check (backend)** | https://learning-dna-api-xa4z.onrender.com/api/status |
+|  **Source code** | https://github.com/aradhana-bit/learning-dna |
 
 >  **Note:** the backend runs on a free Render plan and sleeps after ~15 minutes of inactivity. The **first load can take 30–60 seconds** while it wakes up. The app shows a loading message that explains this, and everything is fast afterwards.
 
