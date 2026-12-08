@@ -288,8 +288,8 @@ We would rather be clear than overclaim.
 
 <div align="center">
 
-**Built with  for every kind of learner.**
+**Built with care for every kind of learner.**
 
-[ Try the live demo](https://learning-dna.vercel.app)
+[Open the live demo](https://learning-dna.vercel.app)
 
 </div>
